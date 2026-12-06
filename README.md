@@ -33,5 +33,4 @@ I understand AI from the gradients up: I derive every formula and write the tens
 
 ## Contact
 
-[![Email](https://img.shields.io/badge/Email-juanmunozr%40unicauca.edu.co-EA4335?logo=gmail&logoColor=white&style=flat-square)](mailto:juanmunozr@unicauca.edu.co)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://www.linkedin.com/in/juan-sebastian-mu%C3%B1oz-ruiz-907858306/)
